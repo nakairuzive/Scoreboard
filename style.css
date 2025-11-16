@@ -1,0 +1,36 @@
+body{
+    align-items: center;
+}
+
+.score-cards{
+    display: flex;
+    padding: 80px;
+    justify-content: space-around;
+}
+
+#team{
+    text-align: center;
+}
+#team h1{
+    font-weight: 700;
+    size: 40px;
+    line-height:35.89px;
+}
+
+.score-box{
+    display: flex;
+    justify-content: space-around;
+    background-color: green;
+    height: 120px;
+    width: 155px;
+    text-align: center;
+    align-items: center;
+}
+
+.score-btns{
+    width: 155px;
+    height: 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
