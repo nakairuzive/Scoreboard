@@ -1,16 +1,16 @@
 
 // HOME VARIABLES
-const btn1El = document.querySelector(".add1");
-const btn2El = document.querySelector(".add2");
-const btn3El = document.querySelector(".add3");
+const btn1El = document.querySelector("#btn-add1");
+const btn2El = document.querySelector("#btn-add2");
+const btn3El = document.querySelector("#btn-add3");
 let homeScoreEl = document.querySelector("#home-score")
 let counterHome = 0;
 let firstDigit = "0";
 
 // GUEST VARIABLES
-const btn4El = document.querySelector(".add1-guest");
-const btn5El = document.querySelector(".add2-guest");
-const btn6El = document.querySelector(".add3-guest");
+const btn4El = document.querySelector("#btn-add1-guest");
+const btn5El = document.querySelector("#btn-add2-guest");
+const btn6El = document.querySelector("#btn-add3-guest");
 let guestScoreEl = document.querySelector("#guest-score")
 let counterGuest = 0;
 

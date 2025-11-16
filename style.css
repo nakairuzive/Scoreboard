@@ -1,5 +1,12 @@
+@font-face{
+    src: url("digital-7.ttf");
+    font-family: Digital;
+}
+
+
 body{
     align-items: center;
+    background-color: #1b244a;
 }
 
 .score-cards{
@@ -11,20 +18,32 @@ body{
 #team{
     text-align: center;
 }
-#team h1{
+.team-name{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-weight: 700;
-    size: 40px;
+    width: 149px;
+    height: 36px;
     line-height:35.89px;
+    color: #fafafa;
 }
 
 .score-box{
     display: flex;
     justify-content: space-around;
-    background-color: green;
+    background-color: black;
+    border-radius: 5px;
     height: 120px;
     width: 155px;
     text-align: center;
     align-items: center;
+    margin-top: 20px;
+}
+
+.score{
+    font-family: Digital;
+    font-size: 90px;
+    font-weight: lighter;
+    color: #F94F6D;
 }
 
 .score-btns{
@@ -33,4 +52,15 @@ body{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    margin-top: 20px;
+}
+
+.btn-score{
+    width: 45px;
+    height: 45px;
+    background-color:#1b244a ;
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+    color: #9AABD8;
+    font-family: Digital;
 }
